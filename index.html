@@ -1,19 +1,84 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-br">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Java script test</title>
+  <title>Mr.bot - Programador</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      background: url('https://i.pinimg.com/originals/4f/b6/70/4fb670a6e2b9ec8db19d29f19c0f7a40.jpg') no-repeat center center fixed;
+      background-size: cover;
+      font-family: Arial, sans-serif;
+      color: #00ff88;
+      overflow: hidden;
+    }
+
+    .overlay {
+      background: rgba(0, 0, 0, 0.7);
+      padding: 30px;
+      border-radius: 20px;
+      box-shadow: 0px 0px 30px #00ff88;
+      animation: fadeIn 2s ease-in-out;
+      max-width: 700px;
+    }
+
+    h1 {
+      font-size: 2.5em;
+      margin-bottom: 20px;
+      text-shadow: 0px 0px 10px #00ff88;
+    }
+
+    p {
+      font-size: 1.2em;
+      line-height: 1.5;
+      margin-bottom: 30px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 15px 30px;
+      background: #00ff88;
+      color: black;
+      font-weight: bold;
+      font-size: 1.2em;
+      border-radius: 50px;
+      text-decoration: none;
+      box-shadow: 0px 0px 20px #00ff88;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: black;
+      color: #00ff88;
+      box-shadow: 0px 0px 40px #00ff88;
+    }
+
+    @keyframes fadeIn {
+      from {opacity: 0;}
+      to {opacity: 1;}
+    }
+  </style>
 </head>
 <body>
-  <h1>Meu primeiro comando em Js</h1>
-  <script>
-   let nome = "João";
-   let idade = 20;
-   let ativo = true;
-
-  console.log(nome, idade, ativo); 
-
-  </script>
+  <div class="overlay">
+    <h1>🤖 Bem-vindo!</h1>
+    <p>
+      Olá, eu me chamo <strong>Mr.bot</strong> sou programador a 1 ano e crio uma vastidão de coisas:<br>
+      <strong>Sites, Apks, IAs, automações e muito mais!</strong><br><br>
+      As linguagens que eu uso são: <strong>Python, HTML, CSS e Javascript.</strong><br><br>
+      Sobre como funciona o pedido: o valor não é concreto, vai depender de quais recursos totais o produto vai requerer e o tempo.  
+      Mas não se preocupa: aqui os preços são <strong>bem baixos, preço de banana 🍌</strong>.<br><br>
+      Espero que tenha gostado do site demonstrativo.<br>
+      <em>- Mr.bot</em>
+    </p>
+    <a href="https://wa.me/5591985627121" class="btn">💬 Falar comigo no WhatsApp</a>
+  </div>
 </body>
 </html>
